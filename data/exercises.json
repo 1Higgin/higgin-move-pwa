@@ -1,0 +1,785 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "name": "Strength",
+      "exercises": [
+        {
+          "id": "bench-press",
+          "name": "Bench Press",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 40.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "squat",
+          "name": "Squat",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 40.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "deadlift",
+          "name": "Deadlift",
+          "defaults": {
+            "sets": 3,
+            "reps": 8,
+            "target": 50.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "dumbbell-press",
+          "name": "Dumbbell Press",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 10.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "shoulder-press",
+          "name": "Shoulder Press",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 10.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "bicep-curl",
+          "name": "Bicep Curl",
+          "defaults": {
+            "sets": 3,
+            "reps": 12,
+            "target": 8.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "tricep-extension",
+          "name": "Tricep Extension",
+          "defaults": {
+            "sets": 3,
+            "reps": 12,
+            "target": 8.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "lat-pulldown",
+          "name": "Lat Pulldown",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 30.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "leg-press",
+          "name": "Leg Press",
+          "defaults": {
+            "sets": 3,
+            "reps": 12,
+            "target": 60.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "leg-curl",
+          "name": "Leg Curl",
+          "defaults": {
+            "sets": 3,
+            "reps": 12,
+            "target": 20.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "row-machine",
+          "name": "Row Machine",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 25.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "calf-raise",
+          "name": "Calf Raise",
+          "defaults": {
+            "sets": 3,
+            "reps": 15,
+            "target": 20.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "incline-bench-press",
+          "name": "Incline Bench Press",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 30.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "dumbbell-row",
+          "name": "Dumbbell Row",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 10.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "romanian-deadlift",
+          "name": "Romanian Deadlift",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": 40.0,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "lateral-raise",
+          "name": "Lateral Raise",
+          "defaults": {
+            "sets": 3,
+            "reps": 12,
+            "target": 5.0,
+            "unit": "kg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bodyweight",
+      "exercises": [
+        {
+          "id": "press-ups",
+          "name": "Press-ups",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "squats",
+          "name": "Squats",
+          "defaults": {
+            "sets": 3,
+            "reps": 15,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "lunges",
+          "name": "Lunges",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "plank",
+          "name": "Plank",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "seconds"
+          }
+        },
+        {
+          "id": "glute-bridge",
+          "name": "Glute Bridge",
+          "defaults": {
+            "sets": 3,
+            "reps": 15,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "defaults": {
+            "sets": 3,
+            "reps": 20,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "side-plank",
+          "name": "Side Plank",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 20.0,
+            "unit": "seconds"
+          }
+        },
+        {
+          "id": "step-ups",
+          "name": "Step-ups",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "burpees",
+          "name": "Burpees",
+          "defaults": {
+            "sets": 3,
+            "reps": 8,
+            "target": null,
+            "unit": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Power Tower / Dip Station",
+      "exercises": [
+        {
+          "id": "pull-ups",
+          "name": "Pull-ups",
+          "defaults": {
+            "sets": 3,
+            "reps": 5,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "chin-ups",
+          "name": "Chin-ups",
+          "defaults": {
+            "sets": 3,
+            "reps": 5,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "dips",
+          "name": "Dips",
+          "defaults": {
+            "sets": 3,
+            "reps": 8,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "hanging-knee-raises",
+          "name": "Hanging Knee Raises",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "hanging-leg-raises",
+          "name": "Hanging Leg Raises",
+          "defaults": {
+            "sets": 3,
+            "reps": 8,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "wide-grip-pull-ups",
+          "name": "Wide-grip Pull-ups",
+          "defaults": {
+            "sets": 3,
+            "reps": 5,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "close-grip-pull-ups",
+          "name": "Close-grip Pull-ups",
+          "defaults": {
+            "sets": 3,
+            "reps": 5,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "negative-pull-ups",
+          "name": "Negative Pull-ups",
+          "defaults": {
+            "sets": 3,
+            "reps": 5,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "scapular-pull-ups",
+          "name": "Scapular Pull-ups",
+          "defaults": {
+            "sets": 3,
+            "reps": 8,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "hanging-oblique-knee-raises",
+          "name": "Hanging Oblique Knee Raises",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "dead-hang",
+          "name": "Dead Hang",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 20.0,
+            "unit": "seconds"
+          }
+        },
+        {
+          "id": "l-sit-hold",
+          "name": "L-sit Hold",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 10.0,
+            "unit": "seconds"
+          }
+        },
+        {
+          "id": "captain-s-chair-knee-raises",
+          "name": "Captain's Chair Knee Raises",
+          "defaults": {
+            "sets": 3,
+            "reps": 10,
+            "target": null,
+            "unit": null
+          }
+        },
+        {
+          "id": "captain-s-chair-leg-raises",
+          "name": "Captain's Chair Leg Raises",
+          "defaults": {
+            "sets": 3,
+            "reps": 8,
+            "target": null,
+            "unit": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Walking",
+      "exercises": [
+        {
+          "id": "outdoor-walk",
+          "name": "Outdoor Walk",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "brisk-walk",
+          "name": "Brisk Walk",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "hill-walking",
+          "name": "Hill Walking",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Running",
+      "exercises": [
+        {
+          "id": "outdoor-run",
+          "name": "Outdoor Run",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "treadmill-run",
+          "name": "Treadmill Run",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "interval-running",
+          "name": "Interval Running",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 20.0,
+            "unit": "minutes"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cardio",
+      "exercises": [
+        {
+          "id": "exercise-bike",
+          "name": "Exercise Bike",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 20.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "rowing-machine",
+          "name": "Rowing Machine",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 20.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "cross-trainer",
+          "name": "Cross Trainer",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 20.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "treadmill",
+          "name": "Treadmill",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 20.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "skipping",
+          "name": "Skipping",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 10.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "stair-climbing",
+          "name": "Stair Climbing",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 15.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "jumping-jacks",
+          "name": "Jumping Jacks",
+          "defaults": {
+            "sets": 3,
+            "reps": 30,
+            "target": null,
+            "unit": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cycling",
+      "exercises": [
+        {
+          "id": "outdoor-cycling",
+          "name": "Outdoor Cycling",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "indoor-cycling",
+          "name": "Indoor Cycling",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Swimming",
+      "exercises": [
+        {
+          "id": "freestyle-swimming",
+          "name": "Freestyle Swimming",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "breaststroke",
+          "name": "Breaststroke",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "backstroke",
+          "name": "Backstroke",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Flexibility",
+      "exercises": [
+        {
+          "id": "full-body-stretch",
+          "name": "Full Body Stretch",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 15.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "mobility-routine",
+          "name": "Mobility Routine",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 15.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "balance-exercises",
+          "name": "Balance Exercises",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 10.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "hamstring-stretch",
+          "name": "Hamstring Stretch",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "seconds"
+          }
+        },
+        {
+          "id": "hip-flexor-stretch",
+          "name": "Hip Flexor Stretch",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "seconds"
+          }
+        },
+        {
+          "id": "shoulder-mobility",
+          "name": "Shoulder Mobility",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 5.0,
+            "unit": "minutes"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Yoga / Pilates",
+      "exercises": [
+        {
+          "id": "yoga-session",
+          "name": "Yoga Session",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "pilates-session",
+          "name": "Pilates Session",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sports",
+      "exercises": [
+        {
+          "id": "football",
+          "name": "Football",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 60.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "tennis",
+          "name": "Tennis",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 60.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "badminton",
+          "name": "Badminton",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 45.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "dancing",
+          "name": "Dancing",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "hiking",
+          "name": "Hiking",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 60.0,
+            "unit": "minutes"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "exercises": [
+        {
+          "id": "circuit-training",
+          "name": "Circuit Training",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        },
+        {
+          "id": "general-exercise",
+          "name": "General Exercise",
+          "defaults": {
+            "sets": null,
+            "reps": null,
+            "target": 30.0,
+            "unit": "minutes"
+          }
+        }
+      ]
+    }
+  ]
+}
