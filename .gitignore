@@ -28,3 +28,7 @@ test-results/
 *.db
 *.sqlite
 *.sqlite3
+
+# Local project backups
+backups/
+*.before-*

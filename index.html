@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#142235">
+    <meta name="description" content="Higgin Move - your private, offline-first fitness companion.">
+    <title>Higgin Move</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="icons/icon-180.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Higgin Move">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">HIGGIN MOVE</div>
+            <div class="brand-caption">YOUR FITNESS COMPANION</div>
+        </header>
+
+        <main id="main-content" aria-live="polite">
+            <p class="loading-message">Loading Higgin Move...</p>
+        </main>
+
+        <nav class="bottom-nav" aria-label="Main navigation">
+            <button type="button" data-page="home" aria-current="page">
+                Home
+            </button>
+            <button type="button" data-page="progress">
+                Progress
+            </button>
+            <button type="button" data-page="more">
+                Data &amp; Settings
+            </button>
+        </nav>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="js/pwa.js"></script>
+</body>
+</html>
